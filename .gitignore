@@ -1,0 +1,7 @@
+.env
+.env.*
+!.env.example
+.git/
+.DS_Store
+*.log
+task_manager_backup.sql
